@@ -1,0 +1,4 @@
+D:\Amr Shompotti\STUDY\Git\SWE course [M]\obj\Debug\net8.0\SWE course [M].GeneratedMSBuildEditorConfig.editorconfig
+D:\Amr Shompotti\STUDY\Git\SWE course [M]\obj\Debug\net8.0\SWE course [M].AssemblyInfoInputs.cache
+D:\Amr Shompotti\STUDY\Git\SWE course [M]\obj\Debug\net8.0\SWE course [M].AssemblyInfo.cs
+D:\Amr Shompotti\STUDY\Git\SWE course [M]\obj\Debug\net8.0\SWE course [M].csproj.CoreCompileInputs.cache
